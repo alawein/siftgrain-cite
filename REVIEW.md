@@ -4,6 +4,8 @@ Review-only rules for this repository. Kilo Code reads this file from the pull
 request's base branch when repository guidance is enabled. The Claude review
 workflow reads it from the repository's default branch.
 Land guidance changes on the branch each reviewer reads before relying on them.
+When verifying a guidance rollout, check the policy source separately from the
+reviewed head.
 
 ## Shared policy
 
